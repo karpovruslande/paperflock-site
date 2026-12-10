@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Paper Flock — play in your browser</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://paperflockgame.com/play/">
+<meta name="description" content="Play Paper Flock free in your browser: release paper birds one by one so none bumps into another. 870 calm logic puzzles, no sign-up.">
+<meta name="theme-color" content="#10142e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Nunito:wght@500;700;800&display=swap">
+  <script type="module" crossorigin src="./assets/index-m7uvVVK4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BT4pX5Jv.css">
+</head>
+<body data-theme="night">
+
+<!-- Главное меню -->
+<section id="menu" class="screen">
+  <svg class="scene" viewBox="0 0 400 300" aria-hidden="true">
+    <defs>
+      <radialGradient id="moonGlow"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient>
+      <g id="bird"><path d="M40 0 L-34 -32 L-18 0 Z" fill="var(--paper)"/><path d="M40 0 L-18 0 L-34 32 Z" fill="var(--paper-shade)"/><path d="M40 0 L8 0 L14 -9 Z" fill="var(--paper-head)"/></g>
+    </defs>
+    <circle cx="312" cy="74" r="70" fill="url(#moonGlow)"/>
+    <circle cx="312" cy="74" r="34" fill="#ffe2a0"/>
+    <circle cx="300" cy="66" r="6" fill="#f2cf83"/><circle cx="322" cy="88" r="4" fill="#f2cf83"/>
+    <g fill="var(--star)"><circle cx="40" cy="40" r="1.6"/><circle cx="120" cy="22" r="1.2"/><circle cx="200" cy="56" r="1.4"/><circle cx="70" cy="110" r="1"/><circle cx="380" cy="160" r="1.3"/><circle cx="240" cy="18" r="1"/></g>
+    <path d="M0 236 L60 236 L60 214 L96 214 L96 196 L132 196 L132 236 L400 236 L400 300 L0 300 Z" fill="var(--roof)"/>
+    <path d="M0 236 H400" stroke="var(--roof-edge)" stroke-width="3"/>
+    <g class="wx snow" fill="#fff"><circle cx="175" cy="-16" r="2.6" style="--d:9.3s;--l:-0.7s;--x:14px"/><circle cx="58" cy="-9" r="1.4" style="--d:10.5s;--l:-2.1s;--x:-15px"/><circle cx="232" cy="-7" r="1.4" style="--d:7.2s;--l:-5.5s;--x:-17px"/><circle cx="299" cy="-17" r="1.8" style="--d:9.2s;--l:-5.8s;--x:-17px"/><circle cx="305" cy="-2" r="2.6" style="--d:6.2s;--l:-2.2s;--x:15px"/><circle cx="78" cy="-11" r="2.6" style="--d:6.7s;--l:-1.2s;--x:-1px"/><circle cx="296" cy="-15" r="1.4" style="--d:8.9s;--l:-6.4s;--x:3px"/><circle cx="59" cy="-3" r="1.4" style="--d:8.8s;--l:-6.2s;--x:11px"/><circle cx="358" cy="-3" r="2.6" style="--d:9.9s;--l:-4.7s;--x:9px"/><circle cx="195" cy="-11" r="1.8" style="--d:10.0s;--l:-7.0s;--x:-5px"/><circle cx="51" cy="-2" r="2.2" style="--d:8.6s;--l:-8.8s;--x:8px"/><circle cx="157" cy="-1" r="1.4" style="--d:6.6s;--l:-4.2s;--x:1px"/><circle cx="87" cy="-5" r="2.6" style="--d:6.2s;--l:-6.7s;--x:15px"/><circle cx="303" cy="-10" r="2.2" style="--d:9.5s;--l:-5.9s;--x:17px"/><circle cx="243" cy="-18" r="1.4" style="--d:10.7s;--l:-4.7s;--x:-16px"/><circle cx="41" cy="-11" r="2.6" style="--d:7.4s;--l:-3.9s;--x:2px"/><circle cx="21" cy="-6" r="2.2" style="--d:6.8s;--l:-1.2s;--x:-17px"/><circle cx="121" cy="-11" r="1.8" style="--d:9.7s;--l:-4.0s;--x:11px"/><circle cx="51" cy="-15" r="2.6" style="--d:8.0s;--l:-2.8s;--x:-12px"/><circle cx="230" cy="-3" r="2.2" style="--d:9.5s;--l:-9.9s;--x:4px"/><circle cx="128" cy="-16" r="1.4" style="--d:6.9s;--l:-2.3s;--x:-6px"/><circle cx="16" cy="-5" r="1.8" style="--d:7.3s;--l:-0.0s;--x:6px"/></g>
+    <g class="wx leaves"><path d="M-6 0Q0-4 6 0Q0 4-6 0Z" transform="translate(293 -10)" fill="#d4a03a" style="--d:11.0s;--l:-3.8s;--x:-24px"/><path d="M-6 0Q0-4 6 0Q0 4-6 0Z" transform="translate(373 -10)" fill="#b8542e" style="--d:12.8s;--l:-7.9s;--x:-34px"/><path d="M-6 0Q0-4 6 0Q0 4-6 0Z" transform="translate(253 -10)" fill="#b8542e" style="--d:12.0s;--l:-4.7s;--x:11px"/><path d="M-6 0Q0-4 6 0Q0 4-6 0Z" transform="translate(221 -10)" fill="#e8833a" style="--d:10.4s;--l:-4.8s;--x:-16px"/><path d="M-6 0Q0-4 6 0Q0 4-6 0Z" transform="translate(54 -10)" fill="#e8833a" style="--d:10.2s;--l:-1.3s;--x:36px"/><path d="M-6 0Q0-4 6 0Q0 4-6 0Z" transform="translate(46 -10)" fill="#e8833a" style="--d:8.0s;--l:-1.8s;--x:-28px"/><path d="M-6 0Q0-4 6 0Q0 4-6 0Z" transform="translate(206 -10)" fill="#b8542e" style="--d:8.1s;--l:-10.5s;--x:38px"/></g>
+    <g class="flock">
+      <use href="#bird" transform="translate(170 214) scale(.42)"/>
+      <use href="#bird" transform="translate(230 220) rotate(180) scale(.42)"/>
+      <use href="#bird" transform="translate(206 186) rotate(-90) scale(.42)" class="b1"/>
+      <use href="#bird" transform="translate(262 150) rotate(-32) scale(.36)" class="b2"/>
+      <use href="#bird" transform="translate(110 120) rotate(-140) scale(.3)" class="b3"/>
+    </g>
+  </svg>
+  <h1 class="logo" data-i18n="app.name">Paper Flock</h1>
+  <p class="lead" data-i18n="app.lead">Отпусти бумажных птиц по одной так, чтобы никто не врезался в соседа.</p>
+  <div class="menu-buttons">
+    <button class="btn primary" id="btnPlay" data-i18n="menu.play">Играть</button>
+    <button class="btn daily-btn" id="btnDaily"><span data-i18n="menu.daily">Головоломка дня</span><small id="dailyNote"></small></button>
+    <div class="menu-row two">
+      <button class="btn" id="btnLevels" data-i18n="menu.levels">Уровни</button>
+      <button class="btn" id="btnModes"><span data-i18n="menu.modes">Режимы</span><i class="dot" id="modesDot" hidden></i></button>
+    </div>
+    <div class="menu-row">
+      <button class="btn ghost" id="btnCollection"><span data-i18n="menu.collection">Коллекция</span><i class="dot" id="collDot" hidden></i></button>
+      <button class="btn ghost" id="btnLetters"><span data-i18n="menu.letters">Письма</span><i class="dot" id="lettersDot" hidden></i></button>
+      <button class="btn ghost icon-btn" id="btnSettings" data-i18n-aria="menu.settings" aria-label="Настройки"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg></button>
+    </div>
+  </div>
+  <p class="streak-line" id="streakLine" hidden></p>
+  <p class="note" id="menuCount"></p>
+</section>
+
+<!-- Список уровней -->
+<section id="levels" class="screen" hidden>
+  <header class="bar">
+    <button class="icon" data-go="menu" data-i18n-aria="nav.back" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 data-i18n="levels.title">Уровни</h2>
+    <span class="total" id="totalStars"></span>
+  </header>
+  <div class="level-grid" id="levelGrid"></div>
+</section>
+
+<!-- Игровой экран -->
+<section id="game" class="screen" hidden>
+  <header class="bar">
+    <button class="icon" data-go="levels" data-i18n-aria="nav.levels" aria-label="К уровням"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 id="levelTitle">Уровень 1</h2>
+    <div class="lives" id="lives" data-i18n-aria="game.lives" aria-label="Жизни"></div>
+  </header>
+  <p class="tip" id="tip"></p>
+  <div class="board" id="board"></div>
+  <p class="left"><span id="birdsLeft"></span> <span class="streak" id="streak" hidden></span></p>
+  <nav class="tools">
+    <button class="tool" id="btnUndo"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg><span data-i18n="game.undo">Отменить</span></button>
+    <button class="tool" id="btnHint"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.6 10.8c.6.5 1.1 1.3 1.1 2.2h5c0-.9.5-1.7 1.1-2.2A6 6 0 0012 3z"/></svg><span><span data-i18n="game.hint">Подсказка</span> <b id="hintCount">3</b></span></button>
+    <button class="tool" id="btnRestart"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 11-2.3-5.6"/><path d="M20 4v5h-5"/></svg><span data-i18n="game.restart">Заново</span></button>
+  </nav>
+
+  <div class="overlay" id="winBox" hidden>
+    <div class="card">
+      <h3 id="winTitle">Стая улетела!</h3>
+      <div class="stars big" id="winStars"></div>
+      <p class="medal-line" id="winMedal" hidden><svg viewBox="0 0 24 24"><path d="M8 3l4 6 4-6"/><circle cx="12" cy="15" r="6"/><path d="M12 12v6M9.5 15h5"/></svg><span data-i18n="win.medal">Медаль «Чистый полёт»</span></p>
+      <p id="winText"></p>
+      <p class="reward" id="winReward" hidden></p>
+      <button class="btn letter-btn" id="btnLetter" hidden></button>
+      <button class="btn primary" id="btnNext">Дальше</button>
+      <button class="btn" id="btnReplay" data-i18n="win.replay">Сыграть ещё раз</button>
+      <button class="btn ghost" id="btnWinBack" data-go="levels">К уровням</button>
+    </div>
+  </div>
+  <div class="overlay" id="bossBox" hidden>
+    <div class="card boss-card">
+      <svg class="crown-big" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h16l1-10-5 4-4-6-4 6-5-4z"/></svg>
+      <p class="kicker" data-i18n="boss.kicker">Финал мира</p>
+      <h3 id="bossWorld">Крыша</h3>
+      <p data-i18n="boss.text">Здесь вся стая мира и её вожак с короной. Вожак улетает последним: сначала отпусти всех остальных так, чтобы он никому не мешал.</p>
+      <button class="btn primary" id="btnBossGo" data-i18n="boss.go">Начать</button>
+    </div>
+  </div>
+  <div class="overlay" id="loseBox" hidden>
+    <div class="card">
+      <h3 id="loseTitle">Жизни закончились</h3>
+      <p id="loseText">Птицы снова сидят на крыше. Попробуй другой порядок.</p>
+      <p class="reward" id="loseReward" hidden></p>
+      <button class="btn primary" id="btnRetry">Заново</button>
+      <button class="btn" id="btnLoseBack" data-go="levels">К уровням</button>
+    </div>
+  </div>
+</section>
+
+<!-- Режимы -->
+<section id="modes" class="screen" hidden>
+  <header class="bar">
+    <button class="icon" data-go="menu" data-i18n-aria="nav.back" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 data-i18n="modes.title">Режимы</h2>
+    <span></span>
+  </header>
+  <div class="scroll" id="modeList"></div>
+</section>
+
+<!-- Редактор -->
+<section id="editor" class="screen" hidden>
+  <header class="bar">
+    <button class="icon" data-go="modes" data-i18n-aria="nav.back" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 data-i18n="editor.title">Редактор</h2>
+    <span></span>
+  </header>
+  <div class="ed-tools">
+    <div class="seg" role="radiogroup" data-i18n-aria="editor.tool" aria-label="Инструмент" id="edTools">
+      <button role="radio" data-tool="bird" aria-checked="true" data-i18n="editor.bird">Птица</button>
+      <button role="radio" data-tool="sleep" data-i18n="editor.sleep">Сон</button>
+      <button role="radio" data-tool="vane" data-i18n="editor.vane">Флюгер</button>
+      <button role="radio" data-tool="erase" data-i18n="editor.erase">Ластик</button>
+    </div>
+    <div class="ed-size">
+      <span data-i18n="editor.size">Поле</span>
+      <button class="mini" data-size="w-">−</button><b id="edW">6</b><button class="mini" data-size="w+">+</button>
+      <span>×</span>
+      <button class="mini" data-size="h-">−</button><b id="edH">7</b><button class="mini" data-size="h+">+</button>
+    </div>
+  </div>
+  <p class="hint ed-help" id="edHelp" data-i18n="editor.help.bird">Нажми на клетку, чтобы поставить птицу; ещё раз — повернуть.</p>
+  <div class="ed-grid" id="edGrid"></div>
+  <p class="ed-status" id="edStatus"></p>
+  <div class="ed-actions">
+    <button class="btn primary" id="edPlay" data-i18n="editor.play">Сыграть</button>
+    <button class="btn" id="edShare" data-i18n="editor.share">Код</button>
+    <button class="btn ghost" id="edClear" data-i18n="editor.clear">Очистить</button>
+  </div>
+  <div class="ed-code" id="edCodeBox" hidden>
+    <input id="edCode" readonly data-i18n-aria="modes.code" aria-label="Код уровня">
+    <p class="hint" id="edCodeNote" data-i18n="editor.codeNote">Скопируй код и отправь другу: он введёт его в «Режимах».</p>
+  </div>
+</section>
+
+<!-- Коллекция -->
+<section id="collection" class="screen" hidden>
+  <header class="bar">
+    <button class="icon" data-go="menu" data-i18n-aria="nav.back" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 data-i18n="coll.title">Коллекция</h2>
+    <span></span>
+  </header>
+  <div class="scroll" id="collGrid"></div>
+</section>
+
+<!-- Письма -->
+<section id="letters" class="screen" hidden>
+  <header class="bar">
+    <button class="icon" data-go="menu" data-i18n-aria="nav.back" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 data-i18n="letters.title">Письма</h2>
+    <span></span>
+  </header>
+  <div class="scroll" id="letterList"></div>
+</section>
+<div class="overlay letter-overlay" id="letterBox" hidden>
+  <article class="card letter">
+    <p class="kicker" id="letterFrom"></p>
+    <h3 id="letterTitle"></h3>
+    <p id="letterText"></p>
+    <button class="btn primary" id="btnLetterClose" data-i18n="letters.close">Сложить письмо</button>
+  </article>
+</div>
+
+<!-- Настройки -->
+<section id="settings" class="screen" hidden>
+  <header class="bar">
+    <button class="icon" data-go="menu" data-i18n-aria="nav.back" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 data-i18n="settings.title">Настройки</h2>
+    <span></span>
+  </header>
+  <div class="settings">
+    <h3 class="group" data-i18n="settings.language">Язык</h3>
+    <label class="row"><select id="optLang" class="lang-select" data-i18n-aria="settings.language" aria-label="Язык"></select></label>
+    <h3 class="group" data-i18n="settings.sound">Звук</h3>
+    <label class="row"><span data-i18n="settings.sfx">Звуки и ноты птиц</span><input type="checkbox" id="optSound"></label>
+    <label class="row"><span data-i18n="settings.music">Музыка</span><input type="checkbox" id="optMusic"></label>
+    <label class="row"><span data-i18n="settings.vibration">Вибрация</span><input type="checkbox" id="optVibro"></label>
+    <h3 class="group" data-i18n="settings.roof">Крыша</h3>
+    <div class="row col"><span data-i18n="settings.theme">Время и сезон</span>
+      <div class="seg wrap" role="radiogroup" data-i18n-aria="settings.theme" aria-label="Время и сезон">
+        <button role="radio" data-theme-opt="auto" data-i18n="theme.auto">Авто</button>
+        <button role="radio" data-theme-opt="night" data-i18n="theme.night">Ночь</button>
+        <button role="radio" data-theme-opt="dawn" data-i18n="theme.dawn">Рассвет</button>
+        <button role="radio" data-theme-opt="winter" data-i18n="theme.winter">Зима</button>
+        <button role="radio" data-theme-opt="autumn" data-i18n="theme.autumn">Осень</button>
+      </div>
+      <p class="hint" id="autoNote"></p>
+    </div>
+    <h3 class="group" data-i18n="settings.comfort">Удобство</h3>
+    <label class="row"><span><span data-i18n="settings.colorblind">Режим для дальтоников</span><small data-i18n="settings.colorblindNote">Безопасные цвета и крупные метки-формы</small></span><input type="checkbox" id="optCb"></label>
+    <label class="row"><span data-i18n="settings.bigText">Крупный текст</span><input type="checkbox" id="optBig"></label>
+    <label class="row"><span><span data-i18n="settings.oneHand">Одной рукой</span><small data-i18n="settings.oneHandNote">Все кнопки внизу экрана</small></span><input type="checkbox" id="optOneHand"></label>
+    <label class="row"><span><span data-i18n="settings.calm">Меньше движения</span><small data-i18n="settings.calmNote">Без погоды, перьев и взмахов</small></span><input type="checkbox" id="optCalm"></label>
+    <h3 class="group" data-i18n="settings.purchases">Покупки</h3>
+    <div class="row col" id="noAdsRow"><span><span data-i18n="settings.noAds">Без рекламы</span><small id="noAdsNote" data-i18n="settings.noAdsNote">Убирает редкие паузы между уровнями. Реклама за подсказки остаётся по желанию.</small></span>
+      <button class="btn" id="btnNoAds">Купить</button>
+    </div>
+    <h3 class="group" data-i18n="settings.stuck">Где я застреваю</h3>
+    <div class="row col"><div id="statsList" class="stats-list"></div>
+      <p class="hint" data-i18n="settings.stuckPrivacy">Статистика хранится только на этом устройстве и никуда не отправляется.</p>
+      <div class="ed-actions two"><button class="btn" id="btnStatsCopy" data-i18n="settings.stuckCopy">Скопировать данные</button><button class="btn ghost" id="btnStatsClear" data-i18n="settings.stuckClear">Очистить</button></div>
+    </div>
+    <p class="hint" data-i18n="settings.keyboard">Клавиатура: стрелки выбирают клетку, N — следующая птица, Enter отпускает, Z — отмена, H — подсказка, R — заново.</p>
+    <button class="btn ghost" id="btnReset" data-i18n="settings.reset">Сбросить прогресс</button>
+    <p class="note" id="resetNote" hidden>Нажми ещё раз, чтобы стереть звёзды.</p>
+  </div>
+</section>
+
+<div class="overlay stub-overlay" id="stubBox" hidden>
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="stubTitle">
+    <p class="kicker" id="stubKicker"></p>
+    <h3 id="stubTitle"></h3>
+    <p id="stubText"></p>
+    <button class="btn primary" id="stubOk"></button>
+    <button class="btn ghost" id="stubCancel" hidden></button>
+  </div>
+</div>
+ <p class="sr" id="live" aria-live="polite"></p>
+
+</body>
+</html>
