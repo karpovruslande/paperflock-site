@@ -3,16 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<title>Paper Flock — play in your browser</title>
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="canonical" href="https://paperflockgame.com/play/">
-<meta name="description" content="Play Paper Flock free in your browser: release paper birds one by one so none bumps into another. 870 calm logic puzzles, no sign-up.">
+<title>Paper Flock</title>
+<meta name="claude:search" content="Прототип мобильной головоломки «Paper Flock»: на ночной крыше сидят бумажные птицы-оригами, каждая смотрит в свою сторону. Игрок отпускает их по одной так, чтобы никто не врезался в соседа; есть три жизни, отмена хода, подсказки и одиннадцать миров: длинные птицы, флюгеры, спящие птицы, дымоходы-порталы, птенцы, птицы на нити, цветные ворота, часовые птицы, ветер и фонари в темноте. Логическая головоломка со стрелками в ночной палитре, с медитативной музыкой, сменой сезонов (зима со снегом, осень с листьями, рассвет) и настройками доступности.">
 <meta name="theme-color" content="#10142e">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Nunito:wght@500;700;800&display=swap">
-  <script type="module" crossorigin src="./assets/index-m7uvVVK4.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BT4pX5Jv.css">
+  <script type="module" crossorigin src="./assets/index-BVlhrZzA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-FqAXkYjM.css">
 </head>
 <body data-theme="night">
 
@@ -91,6 +86,8 @@
       <p class="medal-line" id="winMedal" hidden><svg viewBox="0 0 24 24"><path d="M8 3l4 6 4-6"/><circle cx="12" cy="15" r="6"/><path d="M12 12v6M9.5 15h5"/></svg><span data-i18n="win.medal">Медаль «Чистый полёт»</span></p>
       <p id="winText"></p>
       <p class="reward" id="winReward" hidden></p>
+      <button class="btn" id="btnShare" hidden data-i18n="win.share">Поделиться результатом</button>
+      <p class="hint" id="shareNote" hidden></p>
       <button class="btn letter-btn" id="btnLetter" hidden></button>
       <button class="btn primary" id="btnNext">Дальше</button>
       <button class="btn" id="btnReplay" data-i18n="win.replay">Сыграть ещё раз</button>
@@ -111,6 +108,7 @@
       <h3 id="loseTitle">Жизни закончились</h3>
       <p id="loseText">Птицы снова сидят на крыше. Попробуй другой порядок.</p>
       <p class="reward" id="loseReward" hidden></p>
+      <button class="btn primary" id="btnContinue" hidden></button>
       <button class="btn primary" id="btnRetry">Заново</button>
       <button class="btn" id="btnLoseBack" data-go="levels">К уровням</button>
     </div>
@@ -223,6 +221,11 @@
     <h3 class="group" data-i18n="settings.purchases">Покупки</h3>
     <div class="row col" id="noAdsRow"><span><span data-i18n="settings.noAds">Без рекламы</span><small id="noAdsNote" data-i18n="settings.noAdsNote">Убирает редкие паузы между уровнями. Реклама за подсказки остаётся по желанию.</small></span>
       <button class="btn" id="btnNoAds">Купить</button>
+    </div>
+    <div class="row col" id="restoreRow"><button class="btn ghost" id="btnRestore" data-i18n="settings.restore">Восстановить покупки</button><small class="hint" id="restoreNote" hidden></small></div>
+    <h3 class="group" data-i18n="settings.privacy">Конфиденциальность</h3>
+    <div class="row col"><span><span data-i18n="settings.privacyChoices">Выбор конфиденциальности</span><small data-i18n="settings.privacyNote">Согласие на рекламу и аналитику. Можно изменить в любой момент.</small></span>
+      <div class="ed-actions two"><button class="btn" id="btnPrivacy" data-i18n="settings.privacyOpen">Настроить</button><a class="btn ghost" id="lnkPolicy" href="https://paperflockgame.com/privacy/" target="_blank" rel="noopener" data-i18n="settings.privacyPolicy">Политика</a></div>
     </div>
     <h3 class="group" data-i18n="settings.stuck">Где я застреваю</h3>
     <div class="row col"><div id="statsList" class="stats-list"></div>
