@@ -6,8 +6,7 @@
 <title>Paper Flock</title>
 <meta name="claude:search" content="Прототип мобильной головоломки «Paper Flock»: на ночной крыше сидят бумажные птицы-оригами, каждая смотрит в свою сторону. Игрок отпускает их по одной так, чтобы никто не врезался в соседа; есть три жизни, отмена хода, подсказки и одиннадцать миров: длинные птицы, флюгеры, спящие птицы, дымоходы-порталы, птенцы, птицы на нити, цветные ворота, часовые птицы, ветер и фонари в темноте. Логическая головоломка со стрелками в ночной палитре, с медитативной музыкой, сменой сезонов (зима со снегом, осень с листьями, рассвет) и настройками доступности.">
 <meta name="theme-color" content="#10142e">
-  <script type="module" crossorigin src="./assets/index-BVlhrZzA.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-FqAXkYjM.css">
+  <script type="module" crossorigin src="./assets/index-C-VNZBdR.js"></script>
 </head>
 <body data-theme="night">
 
@@ -85,8 +84,10 @@
       <div class="stars big" id="winStars"></div>
       <p class="medal-line" id="winMedal" hidden><svg viewBox="0 0 24 24"><path d="M8 3l4 6 4-6"/><circle cx="12" cy="15" r="6"/><path d="M12 12v6M9.5 15h5"/></svg><span data-i18n="win.medal">Медаль «Чистый полёт»</span></p>
       <p id="winText"></p>
+      <div class="chest" id="winChest" role="img" hidden></div>
       <p class="reward" id="winReward" hidden></p>
       <button class="btn" id="btnShare" hidden data-i18n="win.share">Поделиться результатом</button>
+      <button class="btn" id="btnNotify" hidden data-i18n="notify.ask">Напоминать о головоломке дня</button>
       <p class="hint" id="shareNote" hidden></p>
       <button class="btn letter-btn" id="btnLetter" hidden></button>
       <button class="btn primary" id="btnNext">Дальше</button>
@@ -218,6 +219,8 @@
     <label class="row"><span data-i18n="settings.bigText">Крупный текст</span><input type="checkbox" id="optBig"></label>
     <label class="row"><span><span data-i18n="settings.oneHand">Одной рукой</span><small data-i18n="settings.oneHandNote">Все кнопки внизу экрана</small></span><input type="checkbox" id="optOneHand"></label>
     <label class="row"><span><span data-i18n="settings.calm">Меньше движения</span><small data-i18n="settings.calmNote">Без погоды, перьев и взмахов</small></span><input type="checkbox" id="optCalm"></label>
+    <label class="row"><span><span data-i18n="settings.relaxed">Спокойная игра</span><small data-i18n="settings.relaxedNote">Без жизней: ошибки снижают звёзды, но крыша не проигрывается</small></span><input type="checkbox" id="optRelaxed"></label>
+    <label class="row" id="notifyRow" hidden><span><span data-i18n="settings.notify">Напоминания</span><small id="notifyNote" data-i18n="settings.notifyNote">Не чаще одного в день: головоломка дня и серия</small></span><input type="checkbox" id="optNotify"></label>
     <h3 class="group" data-i18n="settings.purchases">Покупки</h3>
     <div class="row col" id="noAdsRow"><span><span data-i18n="settings.noAds">Без рекламы</span><small id="noAdsNote" data-i18n="settings.noAdsNote">Убирает редкие паузы между уровнями. Реклама за подсказки остаётся по желанию.</small></span>
       <button class="btn" id="btnNoAds">Купить</button>
