@@ -6,7 +6,7 @@
 <title>Paper Flock</title>
 <meta name="claude:search" content="Прототип мобильной головоломки «Paper Flock»: на ночной крыше сидят бумажные птицы-оригами, каждая смотрит в свою сторону. Игрок отпускает их по одной так, чтобы никто не врезался в соседа; есть три жизни, отмена хода, подсказки и одиннадцать миров: длинные птицы, флюгеры, спящие птицы, дымоходы-порталы, птенцы, птицы на нити, цветные ворота, часовые птицы, ветер и фонари в темноте. Логическая головоломка со стрелками в ночной палитре, с медитативной музыкой, сменой сезонов (зима со снегом, осень с листьями, рассвет) и настройками доступности.">
 <meta name="theme-color" content="#10142e">
-  <script type="module" crossorigin src="./assets/index-C-VNZBdR.js"></script>
+  <script type="module" crossorigin src="./assets/index-BOayP3j0.js"></script>
 </head>
 <body data-theme="night">
 
@@ -47,6 +47,10 @@
       <button class="btn ghost" id="btnLetters"><span data-i18n="menu.letters">Письма</span><i class="dot" id="lettersDot" hidden></i></button>
       <button class="btn ghost icon-btn" id="btnSettings" data-i18n-aria="menu.settings" aria-label="Настройки"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg></button>
     </div>
+    <div class="menu-row two play-row" id="playRow" hidden>
+      <button class="btn ghost" id="btnBoards" data-i18n="play.boards">Рекорды</button>
+      <button class="btn ghost" id="btnAchievements" data-i18n="play.achievements">Достижения</button>
+    </div>
   </div>
   <p class="streak-line" id="streakLine" hidden></p>
   <p class="note" id="menuCount"></p>
@@ -71,7 +75,8 @@
   </header>
   <p class="tip" id="tip"></p>
   <div class="board" id="board"></div>
-  <p class="left"><span id="birdsLeft"></span> <span class="streak" id="streak" hidden></span></p>
+  <p class="left"><span id="birdsLeft"></span> <span class="streak" id="streak" hidden></span> <span class="stopwatch" id="stopwatch" hidden></span></p>
+  <div class="race" id="race" hidden><small id="raceLabel"></small><span class="race-bar"><i id="raceMe"></i><b id="raceGhost"></b></span></div>
   <nav class="tools">
     <button class="tool" id="btnUndo"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg><span data-i18n="game.undo">Отменить</span></button>
     <button class="tool" id="btnHint"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.6 10.8c.6.5 1.1 1.3 1.1 2.2h5c0-.9.5-1.7 1.1-2.2A6 6 0 0012 3z"/></svg><span><span data-i18n="game.hint">Подсказка</span> <b id="hintCount">3</b></span></button>
@@ -87,6 +92,7 @@
       <div class="chest" id="winChest" role="img" hidden></div>
       <p class="reward" id="winReward" hidden></p>
       <button class="btn" id="btnShare" hidden data-i18n="win.share">Поделиться результатом</button>
+      <button class="btn" id="btnChallenge" hidden data-i18n="challenge.button">Бросить вызов другу</button>
       <button class="btn" id="btnNotify" hidden data-i18n="notify.ask">Напоминать о головоломке дня</button>
       <p class="hint" id="shareNote" hidden></p>
       <button class="btn letter-btn" id="btnLetter" hidden></button>
@@ -220,6 +226,7 @@
     <label class="row"><span><span data-i18n="settings.oneHand">Одной рукой</span><small data-i18n="settings.oneHandNote">Все кнопки внизу экрана</small></span><input type="checkbox" id="optOneHand"></label>
     <label class="row"><span><span data-i18n="settings.calm">Меньше движения</span><small data-i18n="settings.calmNote">Без погоды, перьев и взмахов</small></span><input type="checkbox" id="optCalm"></label>
     <label class="row"><span><span data-i18n="settings.relaxed">Спокойная игра</span><small data-i18n="settings.relaxedNote">Без жизней: ошибки снижают звёзды, но крыша не проигрывается</small></span><input type="checkbox" id="optRelaxed"></label>
+    <label class="row"><span><span data-i18n="settings.showTime">Секундомер</span><small data-i18n="settings.showTimeNote">Показывать время на крыше и личные рекорды</small></span><input type="checkbox" id="optShowTime"></label>
     <label class="row" id="notifyRow" hidden><span><span data-i18n="settings.notify">Напоминания</span><small id="notifyNote" data-i18n="settings.notifyNote">Не чаще одного в день: головоломка дня и серия</small></span><input type="checkbox" id="optNotify"></label>
     <h3 class="group" data-i18n="settings.purchases">Покупки</h3>
     <div class="row col" id="noAdsRow"><span><span data-i18n="settings.noAds">Без рекламы</span><small id="noAdsNote" data-i18n="settings.noAdsNote">Убирает редкие паузы между уровнями. Реклама за подсказки остаётся по желанию.</small></span>
